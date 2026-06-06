@@ -12,7 +12,7 @@ from sklearn.metrics import accuracy_score, f1_score
 
 # --- 1) Dataset yolları ve Generator ---
 import sys
-if 'google.colab' in sys.modules:
+if os.path.exists('/content'):
     base_dir = "/content/datasets/chest_ct_scan"
 else:
     base_dir = r"C:\Users\90534\OneDrive\Masaüstü\lung cancer\archive\chest_ct_scan"

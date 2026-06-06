@@ -12,7 +12,7 @@ from sklearn.metrics import classification_report, confusion_matrix
 
 # --- 1) Dataset yolları ve Hiperparametreler ---
 import sys
-if 'google.colab' in sys.modules:
+if os.path.exists('/content'):
     base_dir = "/content/datasets/iq_oth_nccd"
 else:
     base_dir = r"C:\Users\90534\OneDrive\Masaüstü\lung cancer\archive\iq_oth_nccd"
